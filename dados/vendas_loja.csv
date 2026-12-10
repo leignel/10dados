@@ -1,0 +1,121 @@
+data,loja,produto,categoria,quantidade,preco_unitario
+2026-01-06,Niterói,Notebook,Informática,3,3200.0
+2026-01-07,Tijuca,Fone de ouvido,Áudio,2,199.9
+2026-01-11,Niterói,Caixa de som,Áudio,4,349.0
+2026-01-11,Centro,Fone de ouvido,Áudio,2,199.9
+2026-01-12,Niterói,Notebook,Informática,2,3200.0
+2026-01-12,Centro,Fone de ouvido,Áudio,2,199.9
+2026-01-13,Barra,Fone de ouvido,Áudio,3,199.9
+2026-01-14,Tijuca,Caixa de som,Áudio,5,349.0
+2026-01-15,Petrópolis,Notebook,Informática,4,3200.0
+2026-01-15,Barra,Mouse,Informática,2,79.9
+2026-01-16,Tijuca,Notebook,Informática,4,3200.0
+2026-01-17,Barra,Caixa de som,Áudio,1,349.0
+2026-01-17,Niterói,Monitor,Informática,5,899.0
+2026-01-20,Niterói,Carregador,Telefonia,10,89.9
+2026-01-20,Petrópolis,Capinha,Telefonia,4,39.9
+2026-01-24,Petrópolis,Monitor,Informática,7,899.0
+2026-01-24,Niterói,Monitor,Informática,11,899.0
+2026-01-25,Niterói,Celular,Telefonia,4,1899.0
+2026-01-27,Niterói,Teclado,Informática,7,149.9
+2026-01-28,Petrópolis,Teclado,Informática,5,149.9
+2026-02-01,Barra,Teclado,Informática,8,149.9
+2026-02-01,Barra,Notebook,Informática,2,3200.0
+2026-02-01,Niterói,Mouse,Informática,3,79.9
+2026-02-02,Petrópolis,Capinha,Telefonia,5,39.9
+2026-02-03,Niterói,Capinha,Telefonia,8,39.9
+2026-02-08,Tijuca,Teclado,Informática,10,149.9
+2026-02-09,Centro,Notebook,Informática,2,3200.0
+2026-02-17,Petrópolis,Capinha,Telefonia,2,39.9
+2026-02-22,Barra,Caixa de som,Áudio,1,349.0
+2026-02-22,Niterói,Notebook,Informática,4,3200.0
+2026-02-22,Niterói,Notebook,Informática,1,3200.0
+2026-02-24,Barra,Fone de ouvido,Áudio,11,199.9
+2026-02-24,Tijuca,Monitor,Informática,8,899.0
+2026-02-24,Centro,Fone de ouvido,Áudio,8,199.9
+2026-02-26,Petrópolis,Teclado,Informática,11,149.9
+2026-02-28,Petrópolis,Fone de ouvido,Áudio,10,199.9
+2026-02-28,Barra,Mouse,Informática,3,79.9
+2026-03-03,Tijuca,Caixa de som,Áudio,12,349.0
+2026-03-11,Niterói,Notebook,Informática,4,3200.0
+2026-03-13,Barra,Teclado,Informática,4,149.9
+2026-03-14,Barra,Mouse,Informática,3,79.9
+2026-03-14,Tijuca,Carregador,Telefonia,3,89.9
+2026-03-18,Niterói,Caixa de som,Áudio,12,349.0
+2026-03-19,Niterói,Capinha,Telefonia,2,39.9
+2026-03-19,Barra,Caixa de som,Áudio,8,349.0
+2026-03-19,Tijuca,Caixa de som,Áudio,3,349.0
+2026-03-19,Petrópolis,Monitor,Informática,1,899.0
+2026-03-21,Niterói,Capinha,Telefonia,5,39.9
+2026-03-22,Tijuca,Notebook,Informática,5,3200.0
+2026-03-22,Barra,Mouse,Informática,8,79.9
+2026-03-25,Centro,Carregador,Telefonia,8,89.9
+2026-03-26,Niterói,Mouse,Informática,7,79.9
+2026-03-27,Barra,Capinha,Telefonia,6,39.9
+2026-03-28,Niterói,Caixa de som,Áudio,10,349.0
+2026-04-01,Niterói,Monitor,Informática,8,899.0
+2026-04-03,Barra,Carregador,Telefonia,2,89.9
+2026-04-03,Barra,Carregador,Telefonia,8,89.9
+2026-04-04,Niterói,Caixa de som,Áudio,4,349.0
+2026-04-06,Tijuca,Celular,Telefonia,1,1899.0
+2026-04-06,Barra,Teclado,Informática,8,149.9
+2026-04-08,Tijuca,Carregador,Telefonia,9,89.9
+2026-04-08,Niterói,Teclado,Informática,7,149.9
+2026-04-12,Centro,Celular,Telefonia,2,1899.0
+2026-04-14,Tijuca,Monitor,Informática,11,899.0
+2026-04-14,Tijuca,Notebook,Informática,3,3200.0
+2026-04-20,Petrópolis,Mouse,Informática,1,79.9
+2026-04-20,Petrópolis,Celular,Telefonia,1,1899.0
+2026-04-20,Centro,Capinha,Telefonia,9,39.9
+2026-04-21,Tijuca,Teclado,Informática,10,149.9
+2026-04-22,Tijuca,Capinha,Telefonia,8,39.9
+2026-04-23,Petrópolis,Carregador,Telefonia,4,89.9
+2026-04-23,Tijuca,Notebook,Informática,4,3200.0
+2026-04-23,Petrópolis,Notebook,Informática,1,3200.0
+2026-04-25,Tijuca,Caixa de som,Áudio,5,349.0
+2026-05-03,Centro,Celular,Telefonia,5,1899.0
+2026-05-04,Niterói,Carregador,Telefonia,10,89.9
+2026-05-05,Niterói,Teclado,Informática,4,149.9
+2026-05-06,Tijuca,Notebook,Informática,4,3200.0
+2026-05-06,Petrópolis,Notebook,Informática,5,3200.0
+2026-05-10,Barra,Capinha,Telefonia,6,39.9
+2026-05-10,Petrópolis,Capinha,Telefonia,10,39.9
+2026-05-14,Centro,Caixa de som,Áudio,2,349.0
+2026-05-15,Niterói,Carregador,Telefonia,5,89.9
+2026-05-16,Centro,Fone de ouvido,Áudio,6,199.9
+2026-05-16,Niterói,Capinha,Telefonia,4,39.9
+2026-05-17,Petrópolis,Monitor,Informática,12,899.0
+2026-05-19,Niterói,Fone de ouvido,Áudio,3,199.9
+2026-05-20,Barra,Teclado,Informática,1,149.9
+2026-05-22,Tijuca,Fone de ouvido,Áudio,1,199.9
+2026-05-22,Centro,Carregador,Telefonia,2,89.9
+2026-05-23,Petrópolis,Celular,Telefonia,2,1899.0
+2026-05-24,Centro,Monitor,Informática,3,899.0
+2026-05-24,Barra,Mouse,Informática,10,79.9
+2026-05-25,Tijuca,Monitor,Informática,5,899.0
+2026-05-25,Centro,Teclado,Informática,9,149.9
+2026-05-27,Tijuca,Caixa de som,Áudio,7,349.0
+2026-05-27,Tijuca,Notebook,Informática,4,3200.0
+2026-05-28,Centro,Monitor,Informática,8,899.0
+2026-06-02,Niterói,Celular,Telefonia,3,1899.0
+2026-06-03,Tijuca,Mouse,Informática,4,79.9
+2026-06-03,Barra,Capinha,Telefonia,1,39.9
+2026-06-03,Centro,Teclado,Informática,8,149.9
+2026-06-05,Niterói,Monitor,Informática,4,899.0
+2026-06-06,Barra,Notebook,Informática,4,3200.0
+2026-06-07,Barra,Notebook,Informática,5,3200.0
+2026-06-08,Niterói,Celular,Telefonia,4,1899.0
+2026-06-08,Petrópolis,Capinha,Telefonia,10,39.9
+2026-06-12,Petrópolis,Fone de ouvido,Áudio,2,199.9
+2026-06-13,Tijuca,Fone de ouvido,Áudio,8,199.9
+2026-06-14,Tijuca,Carregador,Telefonia,9,89.9
+2026-06-19,Barra,Mouse,Informática,8,79.9
+2026-06-21,Centro,Celular,Telefonia,4,1899.0
+2026-06-22,Petrópolis,Notebook,Informática,2,3200.0
+2026-06-22,Petrópolis,Mouse,Informática,12,79.9
+2026-06-22,Tijuca,Caixa de som,Áudio,3,349.0
+2026-06-23,Tijuca,Fone de ouvido,Áudio,5,199.9
+2026-06-24,Centro,Mouse,Informática,3,79.9
+2026-06-25,Barra,Capinha,Telefonia,1,39.9
+2026-06-25,Tijuca,Monitor,Informática,1,899.0
+2026-06-26,Barra,Capinha,Telefonia,3,39.9

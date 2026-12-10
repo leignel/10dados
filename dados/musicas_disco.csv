@@ -1,0 +1,61 @@
+titulo,artista,ano,genero,duracao_seg,popularidade,dancabilidade,energia
+Sábado de Purpurina,As Estrelas do Sábado,1983,Funk,183,41,0.68,0.68
+Globo das Estrelas,Banda Purpurina,1982,Disco,305,56,0.49,0.95
+Céu do Amor,Marcos Disco,1976,Disco,334,60,0.64,0.56
+Verão Azul,Lady Neon,1978,Funk,349,61,0.52,0.85
+Neon de Ouro,Marcos Disco,1974,Soul,329,15,0.57,0.51
+Dança Azul,Orquestra Febre,1977,Soul,260,85,0.68,0.67
+Verão de Veludo,Groove Carioca,1976,Disco,395,43,0.93,0.54
+Noite de Ouro,Sexteto Veludo,1975,Disco,316,25,0.52,0.73
+Salto de Veludo,Os Cintilantes,1975,Disco,293,36,0.94,0.51
+Salto de Prata,As Estrelas do Sábado,1977,Funk,354,50,0.52,0.7
+Batida da Meia-Noite,As Estrelas do Sábado,1978,Disco,222,37,0.84,0.68
+Salto do Amor,Trio Globo de Espelhos,1974,Funk,319,20,0.62,0.59
+Pista Azul,Marcos Disco,1983,Funk,220,64,0.91,0.69
+Dança de Cristal,Groove Carioca,1978,Pop,313,76,0.75,0.44
+Luz das Estrelas,Marcos Disco,1976,Funk,287,84,0.74,0.71
+Luz Tropical,Groove Carioca,1981,Disco,205,68,0.86,0.91
+Luz Total,Banda Purpurina,1979,Disco,203,34,0.5,0.66
+Fogo de Ouro,As Estrelas do Sábado,1980,Disco,378,79,0.91,0.6
+Globo Tropical,Marcos Disco,1979,Funk,346,81,0.9,0.49
+Neon do Amor,Banda Purpurina,1977,Soul,344,76,0.46,0.47
+Globo de Prata,Dona Batida,1975,Disco,191,85,0.83,0.96
+Batida Azul,As Estrelas do Sábado,1976,Disco,272,66,0.91,0.51
+Salto sem Fim,Sexteto Veludo,1977,Disco,289,41,0.94,0.8
+Globo de Ouro,Groove Carioca,1980,Pop,294,41,0.58,0.61
+Verão das Estrelas,Trio Globo de Espelhos,1980,Disco,336,67,0.89,0.91
+Verão de Cristal,Marcos Disco,1975,Disco,390,22,0.62,0.61
+Febre de Cristal,Dona Batida,1981,Pop,357,52,0.7,0.69
+Céu Azul,As Estrelas do Sábado,1981,Funk,330,76,0.49,0.71
+Salto Tropical,Lady Neon,1983,Funk,286,23,0.75,0.83
+Globo de Purpurina,Orquestra Febre,1979,Soul,198,65,0.76,0.56
+Brilho de Cristal,Dona Batida,1975,Disco,322,21,0.56,0.83
+Sábado de Veludo,Sexteto Veludo,1974,Funk,280,40,0.62,0.92
+Neon Total,Orquestra Febre,1974,Soul,348,21,0.47,0.61
+Dança de Prata,Sexteto Veludo,1976,Disco,377,35,0.51,0.86
+Noite Tropical,Groove Carioca,1979,Soul,202,65,0.67,0.91
+Noite sem Fim,As Estrelas do Sábado,1983,Funk,295,71,0.94,0.5
+Batida de Prata,Groove Carioca,1982,Disco,297,64,0.55,0.65
+Brilho de Purpurina,Trio Globo de Espelhos,1983,Disco,289,61,0.73,0.96
+Brilho Azul,Banda Purpurina,1983,Disco,225,27,0.77,0.61
+Batida de Purpurina,Sexteto Veludo,1980,Funk,199,59,0.83,0.69
+Brilho de Prata,Orquestra Febre,1974,Funk,224,37,0.74,0.64
+Ritmo das Estrelas,Marcos Disco,1975,Pop,281,30,0.57,0.65
+Salto Total,As Estrelas do Sábado,1983,Soul,242,83,0.6,0.79
+Verão de Prata,Trio Globo de Espelhos,1975,Pop,310,75,0.5,0.93
+Sábado de Cristal,Orquestra Febre,1975,Disco,405,39,0.76,0.72
+Noite da Meia-Noite,Banda Purpurina,1974,Funk,347,70,0.62,0.93
+Céu de Purpurina,Orquestra Febre,1981,Disco,381,36,0.46,0.47
+Batida de Cristal,Trio Globo de Espelhos,1980,Disco,337,84,0.74,0.64
+Ritmo de Purpurina,Banda Purpurina,1975,Disco,187,22,0.79,0.85
+Brilho da Meia-Noite,Marcos Disco,1975,Pop,183,70,0.82,0.51
+Febre de Purpurina,Lady Neon,1974,Soul,359,63,0.74,0.66
+Febre das Estrelas,As Estrelas do Sábado,1979,Funk,350,24,0.52,0.55
+Pista de Ouro,Lady Neon,1978,Disco,200,82,0.6,0.84
+Ritmo da Meia-Noite,Sexteto Veludo,1979,Disco,387,15,0.74,0.77
+Fogo Total,Groove Carioca,1976,Funk,362,22,0.77,0.75
+Neon sem Fim,Marcos Disco,1976,Disco,399,18,0.64,0.79
+Batida de Ouro,Lady Neon,1974,Disco,283,34,0.68,0.92
+Batida sem Fim,Groove Carioca,1981,Disco,219,20,0.69,0.63
+Globo de Cristal,Groove Carioca,1979,Funk,347,63,0.52,0.77
+Noite das Estrelas,Groove Carioca,1982,Disco,192,63,0.75,0.93
